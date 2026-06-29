@@ -1,1 +1,1 @@
-print('Hello NextWave students')
+print('Hello World')
